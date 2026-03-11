@@ -49,3 +49,6 @@ next-env.d.ts
 AGENTS.md
 CLAUDE.md
 *PRD*.md
+# Files blocked by secret scanner - DO NOT REMOVE
+api/src/config/env.ts
+docker-compose.yml
